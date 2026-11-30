@@ -13,6 +13,19 @@
     "discount": null
   },
   {
+    "title": "Compre milhas no AAdvantage com até 50% de desconto",
+    "link": "https://passageirodeprimeira.com/compre-milhas-aadvantage-com-ate-50-desconto/",
+    "date": "2026-11-29T20:44:34+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "50%",
+    "cat": "milhas",
+    "entity": "Outros programas",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Últimas horas! Ganhe 25% de bônus na transferência de parceiros selecionados para o LATAM Pass",
     "link": "https://pontospravoar.com/ultimas-horas-ganhe-25-porcento-bonus-transferencia-parceiros-selecionados-latam-pass/",
     "date": "2026-11-29T18:00:33+00:00",
@@ -65,19 +78,6 @@
     "discount": null
   },
   {
-    "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos da Black Friday!",
-    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-black-friday-dia-27-novembro-2026/",
-    "date": "2026-11-27T23:30:50+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "LATAM Friday! Resgate passagens a partir de R$ 119 ou 2 mil milhas",
     "link": "https://pontospravoar.com/latam-friday-resgate-passagens-119-reais-2-mil-milhas/",
     "date": "2026-11-28T14:04:05+00:00",
@@ -91,45 +91,6 @@
     "discount": null
   },
   {
-    "title": "América do Sul! Latam, Jetsmart e Sky têm voos para Argentina, Chile, Uruguai e mais destinos a partir de R$ 940 ida e volta!",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-america-do-sul-26-11-26",
-    "date": "2026-11-26T21:38:23+00:00",
-    "source": "Melhores Destinos",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 940.0,
-    "discount": null
-  },
-  {
-    "title": "México e Caribe! Mega Promo Latam tem voos para Costa Rica, Cancún e mais a partir de R$ 2.348 ida e volta!",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-caribe-mexico-26-11-26",
-    "date": "2026-11-26T22:24:20+00:00",
-    "source": "Melhores Destinos",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 2348.0,
-    "discount": null
-  },
-  {
-    "title": "África do Sul 🇿🇦 Mega Promo Latam tem voos para Joanesburgo ou Cidade do Cabo a partir de R$ 3.564 ida e volta!",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-africa-do-sul-26-11-26",
-    "date": "2026-11-26T21:02:37+00:00",
-    "source": "Melhores Destinos",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 3564.0,
-    "discount": null
-  },
-  {
     "title": "Ida e volta entre São Paulo e Buenos Aires em Executiva por R$ 3.595 + taxas com a Livelo",
     "link": "https://passageirodeprimeira.com/ida-e-volta-entre-sao-paulo-e-buenos-aires-em-executiva-por-r-3-595-taxas-com-a-livelo/",
     "date": "2026-11-27T20:00:09+00:00",
@@ -140,45 +101,6 @@
     "kind": "Em dinheiro",
     "cpm": null,
     "fare": 3595.0,
-    "discount": null
-  },
-  {
-    "title": "Oceania! Mega Promo Latam tem voos para Austrália ou Nova Zelândia a partir de R$ 6.044 ida e volta!",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-oceania-26-11-26",
-    "date": "2026-11-26T21:16:07+00:00",
-    "source": "Melhores Destinos",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 6044.0,
-    "discount": null
-  },
-  {
-    "title": "Livelo oferece ida e volta para Lisboa em Executiva por R$ 6.273 + taxas",
-    "link": "https://passageirodeprimeira.com/livelo-oferece-ida-e-volta-para-lisboa-em-executiva-por-r-6-273-taxas/",
-    "date": "2026-11-27T18:20:46+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "Outras companhias",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 6273.0,
-    "discount": null
-  },
-  {
-    "title": "Europa de Executiva! Mega Promo Latam tem voos para Lisboa, Madri e outras cidades a partir de R$ 10.070 ida e volta!",
-    "link": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-mega-promo-latam-executiva-europa-26-11-26",
-    "date": "2026-11-26T22:33:23+00:00",
-    "source": "Melhores Destinos",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 10070.0,
     "discount": null
   },
   {
@@ -203,19 +125,6 @@
     "cat": "passagem",
     "entity": "LATAM",
     "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "🔴 [LIVE] MEGA PROMO LATAM: até 40% OFF! Brasil, Chile, EUA e Europa | Nacionais desde R$ 267 ida e volta",
-    "link": "https://www.melhoresdestinos.com.br/live-mega-promo-latam-black-friday-2026-yt.html",
-    "date": "2026-11-26T21:05:55+00:00",
-    "source": "Melhores Destinos",
-    "percent": "40%",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Em dinheiro",
     "cpm": null,
     "fare": null,
     "discount": null
