@@ -26,6 +26,19 @@
     "discount": null
   },
   {
+    "title": "Milheiro a partir de R$ 29,88! Compre pontos Livelo com até 56% de desconto e mais 3% OFF no Pix",
+    "link": "https://www.melhorescartoes.com.br/livelo-compra-pontos-56-off-3-pix-dez26.html",
+    "date": "2026-12-04T19:59:51+00:00",
+    "source": "Melhores Cartões",
+    "percent": "56%",
+    "cat": "milhas",
+    "entity": "Livelo",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": 29.88,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Livelo oferece até 56% de desconto na compra de pontos para assinantes do Clube – milheiro a partir de R$ 29,88",
     "link": "https://passageirodeprimeira.com/livelo-oferece-ate-56-de-desconto-na-compra-de-pontos-para-assinantes-do-clube-milheiro-a-partir-de-r-2988/",
     "date": "2026-12-04T16:20:11+00:00",
@@ -35,6 +48,19 @@
     "entity": "Livelo",
     "kind": "Compra de milhas ou pontos",
     "cpm": 29.88,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Missão LATAM Pass: ganhe 1.500 milhas extras ao realizar transferências bancárias",
+    "link": "https://passageirodeprimeira.com/missao-latam-pass-ganhe-1-500-milhas-extras-realizar-transferencias-bancarias/",
+    "date": "2026-12-04T19:10:41+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "LATAM Pass",
+    "kind": "Transferência bonificada",
+    "cpm": null,
     "fare": null,
     "discount": null
   },
@@ -91,50 +117,11 @@
     "discount": null
   },
   {
-    "title": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
-    "link": "https://www.melhorescartoes.com.br/azul-c6-bank-100-bonus-dez26.html",
-    "date": "2026-12-04T13:16:19+00:00",
-    "source": "Melhores Cartões",
-    "percent": "100%",
-    "cat": "milhas",
-    "entity": "Azul Fidelidade",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
     "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
     "date": "2026-12-04T12:46:12+00:00",
     "source": "Passageiro de Primeira",
     "percent": "100%",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Acaba hoje! Azul Fidelidade com até 100% de bônus na transferência de pontos da Livelo",
-    "link": "https://pontospravoar.com/acaba-hoje-azul-fidelidade-ate-100-porcento-bonus-transferencia-pontos-livelo/",
-    "date": "2026-12-04T11:00:24+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "100%",
-    "cat": "milhas",
-    "entity": "Azul Fidelidade",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 3 de dezembro de 2026",
-    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-3-dezembro-2026/",
-    "date": "2026-12-03T23:00:26+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
     "cat": "milhas",
     "entity": "Outros programas",
     "kind": "Transferência bonificada",
@@ -166,6 +153,19 @@
     "kind": "Transferência bonificada",
     "cpm": null,
     "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
+    "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
+    "date": "2026-12-04T23:03:08+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "LATAM",
+    "kind": "Com milhas ou pontos",
+    "cpm": null,
+    "fare": 129.0,
     "discount": null
   },
   {
@@ -221,6 +221,19 @@
     "discount": null
   },
   {
+    "title": "Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho com passagem cortesia",
+    "link": "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
+    "date": "2026-12-04T21:20:34+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Azul",
+    "kind": "Com milhas ou pontos",
+    "cpm": null,
+    "fare": 2748.0,
+    "discount": null
+  },
+  {
     "title": "Itália! Seleção de passagens aéreas para Roma, Veneza e Milão a partir de R$ 3.787 ida e volta",
     "link": "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
     "date": "2026-12-03T13:00:23+00:00",
@@ -234,6 +247,32 @@
     "discount": null
   },
   {
+    "title": "Resgate para usar amanhã! Cupom Mercado Livre oferece 20% OFF em milhares de itens selecionados",
+    "link": "https://www.melhorescartoes.com.br/cupom-mercado-livre-20-desconto-04dez26.html",
+    "date": "2026-12-04T22:34:35+00:00",
+    "source": "Melhores Cartões",
+    "percent": "20%",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Com milhas ou pontos",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Azul oferece até 10% de desconto em passagens no Azul Pelo Mundo",
+    "link": "https://passageirodeprimeira.com/azul-oferece-ate-10-de-desconto-em-passagens-no-azul-pelo-mundo-2/",
+    "date": "2026-12-04T19:50:05+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "10%",
+    "cat": "passagem",
+    "entity": "Azul",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
     "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
     "date": "2026-12-03T19:10:26+00:00",
@@ -241,19 +280,6 @@
     "percent": "",
     "cat": "passagem",
     "entity": "Azul",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Decolar oferece cupom de 15% de desconto em passagens para Portugal + 4 pontos Livelo por dólar gasto",
-    "link": "https://passageirodeprimeira.com/decolar-oferece-cupom-de-15-de-desconto-em-passagens-para-portugal-4-pontos-livelo-por-dolar-gasto/",
-    "date": "2026-12-03T14:32:44+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "15%",
-    "cat": "passagem",
-    "entity": "Outras companhias",
     "kind": "Com milhas ou pontos",
     "cpm": null,
     "fare": null,
