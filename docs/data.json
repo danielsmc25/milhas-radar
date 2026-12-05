@@ -1,18 +1,5 @@
 [
   {
-    "title": "Azul Fidelidade e Livelo: milheiro a partir de R$ 13,38 usando o pontos + dinheiro",
-    "link": "https://pontospravoar.com/azul-fidelidade-livelo-milheiro-13-reais-38-centavos-usando-pontos-dinheiro/",
-    "date": "2026-12-04T15:00:40+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Azul Fidelidade",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": 13.38,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 22,68",
     "link": "https://passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
     "date": "2026-12-04T14:50:55+00:00",
@@ -39,6 +26,19 @@
     "discount": null
   },
   {
+    "title": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
+    "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
+    "date": "2026-12-05T14:00:01+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "100%",
+    "cat": "milhas",
+    "entity": "Azul Fidelidade",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 4 de dezembro de 2026",
     "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-4-dezembro-2026/",
     "date": "2026-12-04T23:30:46+00:00",
@@ -59,19 +59,6 @@
     "percent": "",
     "cat": "milhas",
     "entity": "LATAM Pass",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Últimas horas! Smiles com bônus de até 375% na compra de milhas",
-    "link": "https://pontospravoar.com/ultimas-horas-smiles-bonus-ate-375-porcento-compra-milhas/",
-    "date": "2026-12-04T16:00:05+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "375%",
-    "cat": "milhas",
-    "entity": "Smiles",
     "kind": "Transferência bonificada",
     "cpm": null,
     "fare": null,
@@ -104,19 +91,6 @@
     "discount": null
   },
   {
-    "title": "Compre pontos Livelo com 56% de desconto + desconto extra pagando no Pix",
-    "link": "https://pontospravoar.com/compre-pontos-livelo-56-porcento-desconto-desconto-extra-pagando-pix/",
-    "date": "2026-12-04T14:02:42+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "56%",
-    "cat": "milhas",
-    "entity": "Livelo",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
     "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
     "date": "2026-12-04T12:46:12+00:00",
@@ -125,19 +99,6 @@
     "cat": "milhas",
     "entity": "Outros programas",
     "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Ganhe 3.000 pontos na Revolut com apenas R$ 150 em compras",
-    "link": "https://passageirodeprimeira.com/ganhe-3-000-pontos-na-revolut-com-apenas-r-150-em-compras/",
-    "date": "2026-12-03T19:30:42+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Compra de milhas ou pontos",
     "cpm": null,
     "fare": null,
     "discount": null
@@ -208,19 +169,6 @@
     "discount": null
   },
   {
-    "title": "Azul oferece trecho para Porto a partir de R$ 1.230 ou 87 mil pontos + taxas",
-    "link": "https://passageirodeprimeira.com/azul-oferece-trecho-para-porto-a-partir-de-r-1-230-ou-87-mil-pontos-taxas/",
-    "date": "2026-12-03T20:39:32+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "Azul",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": 1230.0,
-    "discount": null
-  },
-  {
     "title": "Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho com passagem cortesia",
     "link": "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
     "date": "2026-12-04T21:20:34+00:00",
@@ -268,19 +216,6 @@
     "cat": "passagem",
     "entity": "Azul",
     "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Azul tem passagens nacionais a partir de 3.120 pontos ou R$ 43 + taxas",
-    "link": "https://passageirodeprimeira.com/azul-tem-passagens-nacionais-a-partir-de-3-120-pontos-ou-r-43-taxas/",
-    "date": "2026-12-03T19:10:26+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "Azul",
-    "kind": "Com milhas ou pontos",
     "cpm": null,
     "fare": null,
     "discount": null
