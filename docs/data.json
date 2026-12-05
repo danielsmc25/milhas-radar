@@ -52,6 +52,19 @@
     "discount": null
   },
   {
+    "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 4 de dezembro de 2026",
+    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-4-dezembro-2026/",
+    "date": "2026-12-04T23:30:46+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Outros programas",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Missão LATAM Pass: ganhe 1.500 milhas extras ao realizar transferências bancárias",
     "link": "https://passageirodeprimeira.com/missao-latam-pass-ganhe-1-500-milhas-extras-realizar-transferencias-bancarias/",
     "date": "2026-12-04T19:10:41+00:00",
@@ -169,16 +182,55 @@
     "discount": null
   },
   {
-    "title": "Relax nas águas termais! Voos diretos para Caldas Novas a partir de R$ 480 ida e volta – incluindo datas nas férias!",
-    "link": "https://www.melhoresdestinos.com.br/promocao/aguas-termais-voos-diretos-caldas-novas-480",
-    "date": "2026-12-03T13:25:05+00:00",
+    "title": "Ofertas nacionais! Passagens da Azul, Gol e Latam a partir de R$ 259 ida e volta para 61 destinos",
+    "link": "https://www.melhoresdestinos.com.br/promocao/ofertas-nacionais-passagens-azul-gol-latam-286",
+    "date": "2026-12-04T21:52:15+00:00",
+    "source": "Melhores Destinos",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "LATAM",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 259.0,
+    "discount": null
+  },
+  {
+    "title": "Muito bom! Voos Latam para Cabo Frio ou Macaé a partir de R$ 380 ida e volta, na melhor época para curtir Búzios e Arraial do Cabo",
+    "link": "https://www.melhoresdestinos.com.br/promocao/muito-bom-voos-cabo-frio-macae-419",
+    "date": "2026-12-04T19:46:27+00:00",
+    "source": "Melhores Destinos",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "LATAM",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 380.0,
+    "discount": null
+  },
+  {
+    "title": "Partiu Bahia! Voos baratos para Salvador a partir de R$ 583 ida e volta saindo de São Paulo e mais cidades",
+    "link": "https://www.melhoresdestinos.com.br/promocao/partiu-bahia-voos-salvador-583",
+    "date": "2026-12-04T18:01:41+00:00",
     "source": "Melhores Destinos",
     "percent": "",
     "cat": "passagem",
     "entity": "Outras companhias",
     "kind": "Em dinheiro",
     "cpm": null,
-    "fare": 480.0,
+    "fare": 583.0,
+    "discount": null
+  },
+  {
+    "title": "Porto de Galinhas com tudo! Pacotes com voos mais hotel a partir de R$ 1.093 ida e volta e cupom de desconto",
+    "link": "https://www.melhoresdestinos.com.br/promocao/porto-de-galinhas-pacotes-voos-hotel-1093",
+    "date": "2026-12-04T19:08:19+00:00",
+    "source": "Melhores Destinos",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 1093.0,
     "discount": null
   },
   {
@@ -195,32 +247,6 @@
     "discount": null
   },
   {
-    "title": "Bom demais! Passagens baratas para Cancún ou Punta Cana a partir de R$ 2.266 saindo de São Paulo",
-    "link": "https://www.melhoresdestinos.com.br/promocao/bom-demais-passagens-baratas-para-cancun-punta-cana-03dez26",
-    "date": "2026-12-03T13:02:50+00:00",
-    "source": "Melhores Destinos",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "Outras companhias",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 2266.0,
-    "discount": null
-  },
-  {
-    "title": "Partiu Disney e Universal! Passagens para Orlando a partir de R$ 2.691 e ingressos com desconto",
-    "link": "https://www.melhoresdestinos.com.br/promocao/partiu-disney-e-universal-passagens-orlando-03dez26",
-    "date": "2026-12-03T12:13:59+00:00",
-    "source": "Melhores Destinos",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "Outras companhias",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": 2691.0,
-    "discount": null
-  },
-  {
     "title": "Porto a partir de R$ 2.748 ou 192 mil pontos Azul + taxas por trecho com passagem cortesia",
     "link": "https://passageirodeprimeira.com/porto-a-partir-r-2-748-ou-192-mil-pontos-azul-taxas-trecho-passagem-cortesia/",
     "date": "2026-12-04T21:20:34+00:00",
@@ -234,16 +260,16 @@
     "discount": null
   },
   {
-    "title": "Itália! Seleção de passagens aéreas para Roma, Veneza e Milão a partir de R$ 3.787 ida e volta",
-    "link": "https://www.melhoresdestinos.com.br/promocao/italia-selecao-passagens-roma-veneza-milao-3787",
-    "date": "2026-12-03T13:00:23+00:00",
+    "title": "Bom preço! Voos para Dubai com a Qatar Airways a partir de R$ 4.708 ida e volta, com bagagem despachada",
+    "link": "https://www.melhoresdestinos.com.br/promocao/bom-preco-voos-dubai-4860-qatar",
+    "date": "2026-12-04T22:30:20+00:00",
     "source": "Melhores Destinos",
     "percent": "",
     "cat": "passagem",
-    "entity": "Outras companhias",
+    "entity": "Qatar",
     "kind": "Em dinheiro",
     "cpm": null,
-    "fare": 3787.0,
+    "fare": 4708.0,
     "discount": null
   },
   {
