@@ -1,8 +1,8 @@
 [
   {
-    "title": "Receba até 100.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 22,68",
-    "link": "https://passageirodeprimeira.com/receba-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
-    "date": "2026-12-04T14:50:55+00:00",
+    "title": "Último dia para receber até 100.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 22,68",
+    "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-100-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2268/",
+    "date": "2026-12-06T12:00:43+00:00",
     "source": "Passageiro de Primeira",
     "percent": "",
     "cat": "milhas",
@@ -26,6 +26,32 @@
     "discount": null
   },
   {
+    "title": "Você realmente precisa transferir seus pontos agora?",
+    "link": "https://pontospravoar.com/voce-realmente-precisa-transferir-seus-pontos-agora/",
+    "date": "2026-12-06T17:00:47+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Outros programas",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "A vaca foi para o brejo? Semana do Milheiro – 30 de novembro a 6 de dezembro",
+    "link": "https://pontospravoar.com/vaca-brejo-semana-milheiro-30-novembro-a-6-dezembro/",
+    "date": "2026-12-06T14:03:03+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Outros programas",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Transfira pontos do C6 Bank para o Azul Fidelidade com até 100% de bônus",
     "link": "https://pontospravoar.com/transfira-pontos-c6-bank-azul-fidelidade-ate-100-porcento-bonus/",
     "date": "2026-12-05T14:00:01+00:00",
@@ -33,19 +59,6 @@
     "percent": "100%",
     "cat": "milhas",
     "entity": "Azul Fidelidade",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 4 de dezembro de 2026",
-    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-4-dezembro-2026/",
-    "date": "2026-12-04T23:30:46+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
     "kind": "Transferência bonificada",
     "cpm": null,
     "fare": null,
@@ -75,45 +88,6 @@
     "kind": "Transferência bonificada",
     "cpm": null,
     "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Nomad oferece bônus de até 45 mil milhas Smiles para novos clientes",
-    "link": "https://passageirodeprimeira.com/nomad-oferece-bonus-de-ate-45-mil-milhas-smiles-para-novos-clientes/",
-    "date": "2026-12-04T15:20:27+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Azul oferece até 100% de bônus nas transferências de pontos do C6 Bank",
-    "link": "https://passageirodeprimeira.com/azul-oferece-ate-100-de-bonus-nas-transferencias-de-pontos-do-c6-bank-2/",
-    "date": "2026-12-04T12:46:12+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "100%",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Por pouco tempo! Resgate passagens pelo Brasil na LATAM a partir de R$ 129",
-    "link": "https://pontospravoar.com/resgate-passagens-brasil-latam-129-reais/",
-    "date": "2026-12-04T23:03:08+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": 129.0,
     "discount": null
   },
   {
@@ -192,6 +166,19 @@
     "kind": "Em dinheiro",
     "cpm": null,
     "fare": 4708.0,
+    "discount": null
+  },
+  {
+    "title": "Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil milhas o trecho",
+    "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26",
+    "date": "2026-12-06T14:59:45+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Com milhas ou pontos",
+    "cpm": null,
+    "fare": null,
     "discount": null
   },
   {
