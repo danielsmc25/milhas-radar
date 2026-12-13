@@ -1,18 +1,5 @@
 [
   {
-    "title": "Último dia para receber 24 mil pontos ao assinar o Clube Livelo Essencial – Milheiro a partir de R$ 22,45",
-    "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-24-mil-pontos-ao-assinar-o-clube-livelo-essencial-milheiro-a-partir-de-r-2245/",
-    "date": "2026-12-11T12:40:00+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Livelo",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": 22.45,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 11 de dezembro de 2026",
     "link": "https://pontospravoar.com/radar-ppv-resumo-das-promocoes-de-acumulo-e-transferencia-de-pontos-do-dia-11-de-dezembro-de-2026/",
     "date": "2026-12-11T23:00:00+00:00",
@@ -43,19 +30,6 @@
     "link": "https://pontospravoar.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-do-uau-caixa/",
     "date": "2026-12-11T20:00:42+00:00",
     "source": "Pontos pra Voar",
-    "percent": "80%",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Últimas horas! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-    "link": "https://www.melhorescartoes.com.br/ultimas-horas-smiles-80-bonus-dez26.html",
-    "date": "2026-12-11T19:28:20+00:00",
-    "source": "Melhores Cartões",
     "percent": "80%",
     "cat": "milhas",
     "entity": "Smiles",
@@ -104,58 +78,6 @@
     "discount": null
   },
   {
-    "title": "Transfira pontos do Uau Caixa com até 100% de bônus para o Azul Fidelidade",
-    "link": "https://pontospravoar.com/transfira-pontos-do-uau-caixa-com-ate-100-de-bonus-para-o-azul-fidelidade/",
-    "date": "2026-12-11T14:00:57+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "100%",
-    "cat": "milhas",
-    "entity": "Azul Fidelidade",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Ganhe até 100% de bônus na transferência do UAU Caixa para o Azul Fidelidade",
-    "link": "https://passageirodeprimeira.com/ganhe-ate-100-bonus-transferencia-uau-caixa-para-azul-fidelidade/",
-    "date": "2026-12-11T13:10:30+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "100%",
-    "cat": "milhas",
-    "entity": "Azul Fidelidade",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Abra sua Conta Global Revolut e ganhe 3.000 pontos ao realizar R$ 150 em compras",
-    "link": "https://passageirodeprimeira.com/abra-conta-global-revolut-ganhe-3-000-pontos-realizar-r-150-compras/",
-    "date": "2026-12-11T11:40:39+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Prorrogado! Smiles oferece até 80% de bônus nas transferências de pontos dos bancos",
-    "link": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/",
-    "date": "2026-12-10T19:08:14+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "80%",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Promo 12.12! Data dupla tem passagens nacionais a partir de R$ 293 ida e volta com Azul, Gol e Latam",
     "link": "https://www.melhoresdestinos.com.br/promocao/12-12-passagens-aereas-293",
     "date": "2026-12-11T19:00:25+00:00",
@@ -195,6 +117,32 @@
     "discount": null
   },
   {
+    "title": "12/12 na LATAM! Passagens em Classe Executiva para África do Sul a partir de R$ 6.383 o trecho",
+    "link": "https://passageirodeprimeira.com/12-12-na-latam-passagens-em-classe-executiva-para-africa-do-sul-a-partir-de-r-6-383/",
+    "date": "2026-12-12T16:31:46+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "LATAM",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 6383.0,
+    "discount": null
+  },
+  {
+    "title": "Livelo oferece 20% de desconto em passagens para o Rio de Janeiro",
+    "link": "https://passageirodeprimeira.com/livelo-oferece-20-de-desconto-em-passagens-para-o-rio-de-janeiro/",
+    "date": "2026-12-12T17:30:52+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "20%",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Voe em dezembro! Cupom exclusivo de 10% OFF em voos na Gol – inclusive para semana de Natal e Ano Novo",
     "link": "https://www.melhoresdestinos.com.br/promocao/desconto-voos-dezembro-gol-10-off-cupom",
     "date": "2026-12-11T21:24:05+00:00",
@@ -208,36 +156,10 @@
     "discount": null
   },
   {
-    "title": "12.12 Latam Pass tem voos nacionais e internacionais com até 40% de desconto - trechos a partir de 3.273 milhas",
-    "link": "https://www.melhoresdestinos.com.br/milhas/latam-pass-12-12-40-off-dez26",
-    "date": "2026-12-11T19:16:03+00:00",
-    "source": "Melhores Cartões",
-    "percent": "40%",
-    "cat": "passagem",
-    "entity": "LATAM",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais",
     "link": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-20-desconto-passagens-nacionais/",
     "date": "2026-12-11T15:40:20+00:00",
     "source": "Passageiro de Primeira",
-    "percent": "20%",
-    "cat": "passagem",
-    "entity": "Azul",
-    "kind": "Em dinheiro",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Azul Fidelidade oferece até 20% de desconto em passagens nacionais para membros do Clube Azul",
-    "link": "https://pontospravoar.com/azul-fidelidade-oferece-ate-20-de-desconto-em-passagens-nacionais-para-membros-do-clube-azul/",
-    "date": "2026-12-11T15:00:36+00:00",
-    "source": "Pontos pra Voar",
     "percent": "20%",
     "cat": "passagem",
     "entity": "Azul",
