@@ -1,5 +1,18 @@
 [
   {
+    "title": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
+    "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-17dez26",
+    "date": "2026-12-17T13:55:55+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": 15.55,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Último dia para receber até 90.000 pontos ao assinar o Clube Livelo Especial – Milheiro a partir de R$ 25,20",
     "link": "https://passageirodeprimeira.com/ultimo-dia-para-receber-ate-90-000-pontos-ao-assinar-o-clube-livelo-especial-milheiro-a-partir-de-r-2520/",
     "date": "2026-12-16T12:58:16+00:00",
@@ -9,6 +22,58 @@
     "entity": "Livelo",
     "kind": "Compra de milhas ou pontos",
     "cpm": 25.2,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+    "link": "https://www.melhorescartoes.com.br/smiles-80-bonus-bancos-dez26.html",
+    "date": "2026-12-17T13:36:37+00:00",
+    "source": "Melhores Cartões",
+    "percent": "80%",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Smiles oferece até 80% de bônus na transferência de pontos de parceiros",
+    "link": "https://pontospravoar.com/smiles-oferece-ate-80-porcento-bonus-transferencia-pontos-parceiros/",
+    "date": "2026-12-17T13:30:56+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "80%",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Receba até 60% de bônus ao transformar cashback do Méliuz em pontos Azul Fidelidade",
+    "link": "https://pontospravoar.com/receba-ate-60-porcento-bonus-transformar-cashback-meliuz-pontos-azul-fidelidade/",
+    "date": "2026-12-17T13:00:12+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "60%",
+    "cat": "milhas",
+    "entity": "Azul Fidelidade",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
+    "link": "https://www.melhorescartoes.com.br/azul-renner-11-pontos-dez26.html",
+    "date": "2026-12-17T12:39:45+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Azul Fidelidade",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": null,
     "fare": null,
     "discount": null
   },
@@ -91,6 +156,19 @@
     "discount": null
   },
   {
+    "title": "Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 pontos o trecho mais taxas",
+    "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26",
+    "date": "2026-12-17T14:21:45+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Azul",
+    "kind": "Com milhas ou pontos",
+    "cpm": null,
+    "fare": 87.0,
+    "discount": null
+  },
+  {
     "title": "Alerta PPV! Encontre passagens nacionais a partir de R$ 172",
     "link": "https://pontospravoar.com/alerta-ppv-encontre-passagens-nacionais-172-reais/",
     "date": "2026-12-16T20:00:02+00:00",
@@ -101,6 +179,19 @@
     "kind": "Em dinheiro",
     "cpm": null,
     "fare": 172.0,
+    "discount": null
+  },
+  {
+    "title": "Voe para Madri por R$ 2.023,42 + taxas o trecho pela Livelo – confira o passo a passo",
+    "link": "https://passageirodeprimeira.com/ida-volta-para-madri-por-r-2-02342-taxas-trecho-pela-livelo-confira-passo-a-passo/",
+    "date": "2026-12-17T13:08:27+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 2023.42,
     "discount": null
   },
   {
