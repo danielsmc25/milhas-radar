@@ -13,6 +13,19 @@
     "discount": null
   },
   {
+    "title": "Último dia! Receba até 382.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 24,55",
+    "link": "https://passageirodeprimeira.com/ultimo-dia-receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455/",
+    "date": "2026-12-20T12:55:14+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Livelo",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": 24.55,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Ainda dá tempo! Cartões GOL Smiles oferecem 1 milha extra por dólar em compras internacionais",
     "link": "https://pontospravoar.com/ainda-tempo-cartoes-gol-smiles-oferecem-1-milha-extra-dolar-compras-internacionais/",
     "date": "2026-12-19T21:00:57+00:00",
@@ -114,19 +127,6 @@
     "kind": "Em dinheiro",
     "cpm": null,
     "fare": 3451.0,
-    "discount": null
-  },
-  {
-    "title": "Azul oferece até 20% de desconto no resgate de passagens para portadores do cartão Azul Itaú",
-    "link": "https://passageirodeprimeira.com/azul-oferece-ate-20-de-desconto-no-resgate-de-passagens-para-portadores-do-cartao-azul-itau-5/",
-    "date": "2026-12-18T17:00:48+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "20%",
-    "cat": "passagem",
-    "entity": "Azul",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": null,
     "discount": null
   }
 ]
