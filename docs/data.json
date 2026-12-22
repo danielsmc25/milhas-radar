@@ -1,18 +1,5 @@
 [
   {
-    "title": "Último dia! Receba até 382.000 pontos ao assinar o Clube Livelo Premium – Milheiro a partir de R$ 24,55",
-    "link": "https://passageirodeprimeira.com/ultimo-dia-receba-ate-382-000-pontos-assinar-clube-livelo-premium-milheiro-a-partir-r-2455/",
-    "date": "2026-12-20T12:55:14+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Livelo",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": 24.55,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Compre pontos Livelo com 55% de desconto e mais 5% OFF no Pix – milheiro a partir de R$ 29,93",
     "link": "https://www.melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html",
     "date": "2026-12-21T17:29:57+00:00",
@@ -35,6 +22,19 @@
     "entity": "Livelo",
     "kind": "Compra de milhas ou pontos",
     "cpm": 29.93,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 21 de dezembro de 2026",
+    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-21-dezembro-2026/",
+    "date": "2026-12-21T23:00:22+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Outros programas",
+    "kind": "Transferência bonificada",
+    "cpm": null,
     "fare": null,
     "discount": null
   },
@@ -72,32 +72,6 @@
     "percent": "80%",
     "cat": "milhas",
     "entity": "Smiles",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Smiles oferece 90% de bônus na transferência de pontos para clientes selecionados",
-    "link": "https://www.melhorescartoes.com.br/bonus-smiles-selecionados-90-dez26.html",
-    "date": "2026-12-21T14:44:45+00:00",
-    "source": "Melhores Cartões",
-    "percent": "90%",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Complicou! Semana do Milheiro – 14 a 20 de dezembro",
-    "link": "https://pontospravoar.com/complicou-semana-milheiro-14-a-20-dezembro/",
-    "date": "2026-12-20T21:00:51+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
     "kind": "Compra de milhas ou pontos",
     "cpm": null,
     "fare": null,
