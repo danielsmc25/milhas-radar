@@ -1,14 +1,27 @@
 [
   {
-    "title": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 – Ganhe 25 mil pontos em 1 ano!",
-    "link": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
-    "date": "2026-12-23T16:10:40+00:00",
-    "source": "Passageiro de Primeira",
+    "title": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
+    "link": "https://pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos/",
+    "date": "2026-12-25T16:00:02+00:00",
+    "source": "Pontos pra Voar",
     "percent": "",
     "cat": "milhas",
-    "entity": "Livelo",
+    "entity": "Smiles",
     "kind": "Compra de milhas ou pontos",
-    "cpm": 21.55,
+    "cpm": 12.42,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Cartões GOL Smiles Visa Infinite e Platinum oferecem milha extra em compras internacionais",
+    "link": "https://pontospravoar.com/cartoes-gol-smiles-visa-infinite-platinum-oferecem-milha-extra-compras-internacionais/",
+    "date": "2026-12-25T19:00:37+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": null,
     "fare": null,
     "discount": null
   },
@@ -39,19 +52,6 @@
     "discount": null
   },
   {
-    "title": "Radar PPV! Resumo das promoções de acúmulo e transferência de pontos do dia 23 de dezembro de 2026",
-    "link": "https://pontospravoar.com/radar-ppv-resumo-promocoes-acumulo-transferencia-pontos-dia-23-dezembro-2026/",
-    "date": "2026-12-23T23:00:32+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "ALL Accor começa a creditar o bônus de 5.000 pontos da campanha de hospedagem sem estadia mínima",
     "link": "https://passageirodeprimeira.com/all-accor-comeca-a-creditar-o-bonus-de-5-000-pontos-da-campanha-de-hospedagem-sem-estadia-minima/",
     "date": "2026-12-23T18:50:03+00:00",
@@ -75,6 +75,19 @@
     "kind": "Em dinheiro",
     "cpm": null,
     "fare": 304.0,
+    "discount": null
+  },
+  {
+    "title": "Singapore Airlines oferece 30% de desconto em trechos selecionados no KrisFlyer",
+    "link": "https://passageirodeprimeira.com/singapore-airlines-oferece-30-desconto-trechos-selecionados-krisflyer/",
+    "date": "2026-12-25T19:30:13+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "30%",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": null,
     "discount": null
   },
   {
