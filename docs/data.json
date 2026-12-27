@@ -1,18 +1,5 @@
 [
   {
-    "title": "Segue valendo! Clube Smiles 1.000 oferece até 15 mil milhas na adesão – milheiro a partir de R$ 12,42",
-    "link": "https://pontospravoar.com/segue-valendo-clube-smiles-1000-ate-15-mil-milhas-adesao-milheiro-12-reais-42-centavos/",
-    "date": "2026-12-25T16:00:02+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": 12.42,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Cartões GOL Smiles Visa Infinite e Platinum oferecem milha extra em compras internacionais",
     "link": "https://pontospravoar.com/cartoes-gol-smiles-visa-infinite-platinum-oferecem-milha-extra-compras-internacionais/",
     "date": "2026-12-25T19:00:37+00:00",
@@ -26,27 +13,14 @@
     "discount": null
   },
   {
-    "title": "Oportunidade para emitir a Primeira Classe da Lufthansa comprando milhas no Miles&More",
-    "link": "https://passageirodeprimeira.com/oportunidade-para-emitir-a-primeira-classe-da-lufthansa-comprando-milhas-no-milesmore-2/",
-    "date": "2026-12-24T13:17:24+00:00",
+    "title": "Turkish Airlines oferece 30% de desconto em resgates com milhas para mais de 100 destinos",
+    "link": "https://passageirodeprimeira.com/turkish-airlines-oferece-30-de-desconto-em-resgates-com-milhas-para-mais-de-100-destinos/",
+    "date": "2026-12-27T13:45:37+00:00",
     "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Quando vale a pena transferir pontos Livelo para o LATAM Pass?",
-    "link": "https://passageirodeprimeira.com/quando-vale-a-pena-transferir-pontos-livelo-para-o-latam-pass/",
-    "date": "2026-12-24T11:00:08+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "LATAM Pass",
-    "kind": "Transferência bonificada",
+    "percent": "30%",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Com milhas ou pontos",
     "cpm": null,
     "fare": null,
     "discount": null
@@ -63,18 +37,5 @@
     "cpm": null,
     "fare": null,
     "discount": null
-  },
-  {
-    "title": "Vale no site todo! Corra e resgate o novo cupom de R$ 40 OFF no Mercado Livre",
-    "link": "https://www.melhorescartoes.com.br/cupom-mercado-livre-9h-24dez26.html",
-    "date": "2026-12-24T12:13:10+00:00",
-    "source": "Melhores Cartões",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "Outras companhias",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": 40.0
   }
 ]
