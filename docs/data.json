@@ -1,5 +1,57 @@
 [
   {
+    "title": "Milheiro Smiles a partir de R$ 15,24 enviando pontos Livelo mais dinheiro com bônus",
+    "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26",
+    "date": "2026-12-28T14:21:33+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": 15.24,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Última chance do ano! Smiles oferece até 80% de bônus nas transferências de parceiros",
+    "link": "https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/",
+    "date": "2026-12-28T14:00:46+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "80%",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+    "link": "https://www.melhorescartoes.com.br/smiles-parceiros-80-bonus-dez26.html",
+    "date": "2026-12-28T13:34:11+00:00",
+    "source": "Melhores Cartões",
+    "percent": "80%",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Shopping Smiles oferece até 17 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+    "link": "https://www.melhorescartoes.com.br/smiles-shopping-parceios-17-milhas-dez26.html",
+    "date": "2026-12-28T11:30:21+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Agora ou nunca! Semana do Milheiro – 21 a 27 de dezembro",
     "link": "https://pontospravoar.com/agora-ou-nunca-semana-milheiro-21-a-27-dezembro/",
     "date": "2026-12-27T21:00:49+00:00",
@@ -8,6 +60,19 @@
     "cat": "milhas",
     "entity": "Outros programas",
     "kind": "Compra de milhas ou pontos",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Latam Pass tem voos promocionais a partir de 3.384 milhas o trecho",
+    "link": "https://www.melhoresdestinos.com.br/milhas/promo-resgate-latam-pass-dez26",
+    "date": "2026-12-28T12:04:23+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "LATAM",
+    "kind": "Com milhas ou pontos",
     "cpm": null,
     "fare": null,
     "discount": null
