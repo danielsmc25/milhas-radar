@@ -1,5 +1,31 @@
 [
   {
+    "title": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
+    "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
+    "date": "2026-12-29T21:00:05+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Esfera",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Smiles agora oferece milhas em compras na Magalu fora do Shopping Smiles",
+    "link": "https://passageirodeprimeira.com/smiles-agora-oferece-milhas-em-compras-na-magalu-fora-do-shopping-smiles/",
+    "date": "2026-12-29T20:23:14+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Smiles oferece até 350% de bônus na compra de milhas",
     "link": "https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html",
     "date": "2026-12-29T14:03:20+00:00",
@@ -65,19 +91,6 @@
     "discount": null
   },
   {
-    "title": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
-    "link": "https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html",
-    "date": "2026-12-28T18:28:14+00:00",
-    "source": "Melhores Cartões",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Livelo",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Última chance do ano! Smiles oferece até 80% de bônus nas transferências de parceiros",
     "link": "https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/",
     "date": "2026-12-28T14:00:46+00:00",
@@ -86,19 +99,6 @@
     "cat": "milhas",
     "entity": "Smiles",
     "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Agora ou nunca! Semana do Milheiro – 21 a 27 de dezembro",
-    "link": "https://pontospravoar.com/agora-ou-nunca-semana-milheiro-21-a-27-dezembro/",
-    "date": "2026-12-27T21:00:49+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Outros programas",
-    "kind": "Compra de milhas ou pontos",
     "cpm": null,
     "fare": null,
     "discount": null
@@ -114,19 +114,6 @@
     "kind": "Com milhas ou pontos",
     "cpm": null,
     "fare": 202.0,
-    "discount": null
-  },
-  {
-    "title": "Turkish Airlines oferece 30% de desconto em resgates com milhas para mais de 100 destinos",
-    "link": "https://passageirodeprimeira.com/turkish-airlines-oferece-30-de-desconto-em-resgates-com-milhas-para-mais-de-100-destinos/",
-    "date": "2026-12-27T13:45:37+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "30%",
-    "cat": "passagem",
-    "entity": "Outras companhias",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": null,
     "discount": null
   }
 ]
