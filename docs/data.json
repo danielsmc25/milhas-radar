@@ -1,14 +1,27 @@
 [
   {
-    "title": "Milheiro Smiles a partir de R$ 15,24 enviando pontos Livelo mais dinheiro com bônus",
-    "link": "https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-livelo-smiles-bonus-28dez26",
-    "date": "2026-12-28T14:21:33+00:00",
+    "title": "Smiles oferece até 350% de bônus na compra de milhas",
+    "link": "https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html",
+    "date": "2026-12-29T14:03:20+00:00",
     "source": "Melhores Cartões",
-    "percent": "",
+    "percent": "350%",
     "cat": "milhas",
     "entity": "Smiles",
-    "kind": "Compra de milhas ou pontos",
-    "cpm": 15.24,
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Último dia! Smiles oferece até 80% de bônus nas transferências de pontos",
+    "link": "https://pontospravoar.com/ultimo-dia-smiles-oferece-ate-80-porcento-bonus-transferencias-pontos/",
+    "date": "2026-12-29T12:00:54+00:00",
+    "source": "Pontos pra Voar",
+    "percent": "80%",
+    "cat": "milhas",
+    "entity": "Smiles",
+    "kind": "Transferência bonificada",
+    "cpm": null,
     "fare": null,
     "discount": null
   },
@@ -78,19 +91,6 @@
     "discount": null
   },
   {
-    "title": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-    "link": "https://www.melhorescartoes.com.br/smiles-parceiros-80-bonus-dez26.html",
-    "date": "2026-12-28T13:34:11+00:00",
-    "source": "Melhores Cartões",
-    "percent": "80%",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Agora ou nunca! Semana do Milheiro – 21 a 27 de dezembro",
     "link": "https://pontospravoar.com/agora-ou-nunca-semana-milheiro-21-a-27-dezembro/",
     "date": "2026-12-27T21:00:49+00:00",
@@ -101,6 +101,19 @@
     "kind": "Compra de milhas ou pontos",
     "cpm": null,
     "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Voos de São Paulo para Salvador a partir de R$ 202 ou 13 mil milhas Smiles o trecho mais taxas",
+    "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26",
+    "date": "2026-12-29T15:26:32+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Com milhas ou pontos",
+    "cpm": null,
+    "fare": 202.0,
     "discount": null
   },
   {
