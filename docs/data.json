@@ -91,16 +91,16 @@
     "discount": null
   },
   {
-    "title": "Última chance do ano! Smiles oferece até 80% de bônus nas transferências de parceiros",
-    "link": "https://pontospravoar.com/ultima-chance-ano-smiles-oferece-ate-80-porcento-bonus-transferencias-parceiros/",
-    "date": "2026-12-28T14:00:46+00:00",
+    "title": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
+    "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
+    "date": "2026-12-29T22:00:59+00:00",
     "source": "Pontos pra Voar",
-    "percent": "80%",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Transferência bonificada",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "LATAM",
+    "kind": "Em dinheiro",
     "cpm": null,
-    "fare": null,
+    "fare": 165.0,
     "discount": null
   },
   {
