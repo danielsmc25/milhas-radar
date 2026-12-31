@@ -26,6 +26,32 @@
     "discount": null
   },
   {
+    "title": "Último dia! Wyndham Rewards oferece até 100% de bônus na compra de pontos",
+    "link": "https://passageirodeprimeira.com/ultimo-dia-wyndham-rewards-oferece-ate-100-bonus-na-compra-de-pontos/",
+    "date": "2026-12-31T18:40:29+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "100%",
+    "cat": "milhas",
+    "entity": "Outros programas",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
+    "title": "Compre pontos a partir de R$ 30,38 com o Turbo Livelo",
+    "link": "https://www.melhorescartoes.com.br/turbo-livelo-promocao-31dez26.html",
+    "date": "2026-12-31T12:15:03+00:00",
+    "source": "Melhores Cartões",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Livelo",
+    "kind": "Compra de milhas ou pontos",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Como aproveitar transferência bonificada para acumular mais milhas",
     "link": "https://passageirodeprimeira.com/como-aproveitar-transferencia-bonificada-para-acumular-mais-milhas/",
     "date": "2026-12-31T11:00:04+00:00",
@@ -52,19 +78,6 @@
     "discount": null
   },
   {
-    "title": "Último dia! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-    "link": "https://www.melhorescartoes.com.br/ultimo-dia-smiles-80-bonus-dez26.html",
-    "date": "2026-12-30T13:50:39+00:00",
-    "source": "Melhores Cartões",
-    "percent": "80%",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
     "title": "Smiles prorroga campanha de até 80% de bônus na transferência de pontos",
     "link": "https://pontospravoar.com/smiles-prorroga-campanha-ate-80-porcento-bonus-transferencia-pontos/",
     "date": "2026-12-30T12:02:27+00:00",
@@ -73,32 +86,6 @@
     "cat": "milhas",
     "entity": "Smiles",
     "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Esfera atualiza paridade de transferência de pontos para o Flying Blue em janeiro",
-    "link": "https://pontospravoar.com/esfera-paridade-transferencia-flying-blue/",
-    "date": "2026-12-29T21:00:05+00:00",
-    "source": "Pontos pra Voar",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Esfera",
-    "kind": "Transferência bonificada",
-    "cpm": null,
-    "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Smiles agora oferece milhas em compras na Magalu fora do Shopping Smiles",
-    "link": "https://passageirodeprimeira.com/smiles-agora-oferece-milhas-em-compras-na-magalu-fora-do-shopping-smiles/",
-    "date": "2026-12-29T20:23:14+00:00",
-    "source": "Passageiro de Primeira",
-    "percent": "",
-    "cat": "milhas",
-    "entity": "Smiles",
-    "kind": "Compra de milhas ou pontos",
     "cpm": null,
     "fare": null,
     "discount": null
@@ -117,16 +104,68 @@
     "discount": null
   },
   {
-    "title": "LATAM oferece oportunidades de voos nacionais a partir de R$ 165",
-    "link": "https://pontospravoar.com/latam-oferece-oportunidades-voos-nacionais-165-reais/",
-    "date": "2026-12-29T22:00:59+00:00",
+    "title": "Véspera de Ano Novo! LATAM oferece passagens nacionais a partir de R$ 138",
+    "link": "https://pontospravoar.com/vespera-ano-novo-latam-oferece-passagens-nacionais-138-reais/",
+    "date": "2026-12-31T15:00:16+00:00",
     "source": "Pontos pra Voar",
     "percent": "",
     "cat": "passagem",
     "entity": "LATAM",
     "kind": "Em dinheiro",
     "cpm": null,
-    "fare": 165.0,
+    "fare": 138.0,
+    "discount": null
+  },
+  {
+    "title": "Últimas ofertas de 2026! Seleção de voos nacionais a partir de R$ 260 ida e volta com Azul, Gol e Latam",
+    "link": "https://www.melhoresdestinos.com.br/promocao/ultimas-ofertas-de-2026-selecao-de-voos-nacionais-a-partir-de-r-260-ida-e-volta-com-azul-gol-e-latam",
+    "date": "2026-12-30T21:43:43+00:00",
+    "source": "Melhores Destinos",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "LATAM",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 260.0,
+    "discount": null
+  },
+  {
+    "title": "Última hora! CVC tem voos nacionais exclusivos para janeiro a partir de R$ 505 ida e volta com bagagem despachada",
+    "link": "https://www.melhoresdestinos.com.br/promocao/ultima-hora-cvc-voos-nacionais-janeiro-505",
+    "date": "2026-12-30T20:33:59+00:00",
+    "source": "Melhores Destinos",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 505.0,
+    "discount": null
+  },
+  {
+    "title": "Caribe amazônico! Voos para Alter do Chão (Santarém) a partir de R$ 809 ida e volta",
+    "link": "https://www.melhoresdestinos.com.br/promocao/caribe-amazonico-voos-santarem-809",
+    "date": "2026-12-30T17:31:47+00:00",
+    "source": "Melhores Destinos",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 809.0,
+    "discount": null
+  },
+  {
+    "title": "África do Sul com bom preço! Voos diretos para Cidade do Cabo a partir de R$ 3.058 ida e volta",
+    "link": "https://www.melhoresdestinos.com.br/promocao/africa-do-sul-bom-preco-cape-town-3058",
+    "date": "2026-12-30T18:20:56+00:00",
+    "source": "Melhores Destinos",
+    "percent": "",
+    "cat": "passagem",
+    "entity": "Outras companhias",
+    "kind": "Em dinheiro",
+    "cpm": null,
+    "fare": 3058.0,
     "discount": null
   }
 ]
