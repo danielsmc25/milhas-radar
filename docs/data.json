@@ -26,6 +26,19 @@
     "discount": null
   },
   {
+    "title": "Cartões que permitem transferir pontos para programas de companhias aéreas internacionais",
+    "link": "https://passageirodeprimeira.com/cartoes-que-permitem-transferir-pontos-para-programas-de-companhias-aereas-internacionais/",
+    "date": "2027-01-01T13:03:50+00:00",
+    "source": "Passageiro de Primeira",
+    "percent": "",
+    "cat": "milhas",
+    "entity": "Outros programas",
+    "kind": "Transferência bonificada",
+    "cpm": null,
+    "fare": null,
+    "discount": null
+  },
+  {
     "title": "Último dia! Wyndham Rewards oferece até 100% de bônus na compra de pontos",
     "link": "https://passageirodeprimeira.com/ultimo-dia-wyndham-rewards-oferece-ate-100-bonus-na-compra-de-pontos/",
     "date": "2026-12-31T18:40:29+00:00",
@@ -75,19 +88,6 @@
     "kind": "Compra de milhas ou pontos",
     "cpm": null,
     "fare": null,
-    "discount": null
-  },
-  {
-    "title": "Voos de São Paulo para Florianópolis por R$ 83 ou 5.500 milhas Smiles o trecho mais taxas",
-    "link": "https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26",
-    "date": "2026-12-30T18:21:40+00:00",
-    "source": "Melhores Cartões",
-    "percent": "",
-    "cat": "passagem",
-    "entity": "Outras companhias",
-    "kind": "Com milhas ou pontos",
-    "cpm": null,
-    "fare": 83.0,
     "discount": null
   },
   {
